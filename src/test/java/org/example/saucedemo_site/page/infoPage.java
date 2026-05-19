@@ -10,7 +10,7 @@ public class infoPage {
         this.page = page;
     }
 
-    // private String continueButton = "#continue";
+    private String continueButton = "#continue";
 
     public void info(String firstName, String lastName, String postalCode){
         page.fill("#first-name", firstName);
@@ -18,7 +18,7 @@ public class infoPage {
         page.fill("#postal-code", postalCode);
     }
 
-    // public void clickContinueButton(){
-    //     page.locator(continueButton).click(new com.microsoft.playwright.options.ClickOptions().setTimeout(60000));
-    // }
+    public void clickContinueButton(){
+        page.click(continueButton);
+    }
 }
